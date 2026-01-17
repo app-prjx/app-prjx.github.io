@@ -1,0 +1,152 @@
+{
+  "settings": {
+    "name": "projectx",
+    "currentPage": "index.html",
+    "theme": {
+      "name": "startm5",
+      "title": "StartM5",
+      "titlePreset": "StartM5",
+      "styling": {
+        "primaryColor": "#9fe870",
+        "secondaryColor": "#ffd7ef",
+        "successColor": "#3a341c",
+        "infoColor": "#320707",
+        "warningColor": "#a0e2e1",
+        "dangerColor": "#ffea64",
+        "mainFont": "Inter Tight",
+        "display1Font": "Inter Tight",
+        "display1Size": 5,
+        "display2Font": "Inter Tight",
+        "display2Size": 4,
+        "display5Font": "Inter Tight",
+        "display5Size": 2,
+        "display7Font": "Inter Tight",
+        "display7Size": 1.4,
+        "display4Font": "Inter Tight",
+        "display4Size": 1.4,
+        "isRoundedImages": true,
+        "isRoundedButtons": true,
+        "isLargeButtons": true,
+        "isGhostButtonBorder": true,
+        "underlinedLinks": false,
+        "isAnimatedOnScroll": false,
+        "isScrollToTopButton": false
+      },
+      "additionalSetColors": [
+        "#181818"
+      ]
+    },
+    "path": "@PROJECT_PATH@",
+    "versionFirst": "5.9.13",
+    "siteFonts": [],
+    "favicon": "@PROJECT_PATH@/assets/images/projectx.jpeg",
+    "robotsSwitcher": true,
+    "robotsText": "User-agent: *\nDisallow: /cgi-bin\nsitemap: https://app-prjx.github.io/sitemap.xml",
+    "sitemapSwitcher": true,
+    "siteUrl": "https://app-prjx.github.io/",
+    "sitemapSwitcherAuto": "on",
+    "mbrsiteDomain": "7oo8lkvbut",
+    "imageResize": false,
+    "usedWebp": false,
+    "cookiesAlert": false,
+    "gdpr": false,
+    "uniqCompNum": 2,
+    "versionPublish": "5.9.13"
+  },
+  "pages": {
+    "index.html": {
+      "settings": {
+        "main": true,
+        "title": "® ProjectX™ - The Future of Futures Trading.",
+        "meta_descr": "Project X is a decentralized exchange (DEX) built on the HyperEVM blockchain with 46 coins and 128 trading pairs available to trade tokens and provide liquidity.",
+        "header_custom": "",
+        "footer_custom": "",
+        "html_before": ""
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <img src=\"@PROJECT_PATH@/assets/images/prjx.png\" alt=\"projectx\">\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_anchor": "image04-0",
+          "_isUserblock": true,
+          "_cid": "v8yezxRTwU",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "& when not (@fullScreen)": {
+              "padding-top": "(@paddingTop * 1rem)",
+              "padding-bottom": "(@paddingBottom * 1rem)"
+            },
+            "& when (@bg-type = \"color\")": {
+              "background-color": "@bg-value"
+            },
+            "& when (@bg-type = \"image\")": {
+              "background-image": "url(@bg-value)"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "display": "block",
+              "background-size": "cover",
+              "background-position": "center center",
+              "width": "100%",
+              "height": "100%",
+              "position": "absolute",
+              "top": "0",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            ".card-wrapper": {
+              "background": "@wrapBgColor",
+              "@media (max-width: 767px)": {
+                "padding": "2rem 1.5rem"
+              },
+              "@media (min-width: 768px) and (max-width: 991px)": {
+                "padding": "2.25rem"
+              },
+              "@media (min-width: 992px)": {
+                "padding": "4rem"
+              }
+            },
+            ".mbr-text, .mbr-section-btn": {
+              "color": "#edefeb",
+              "text-align": "left"
+            },
+            ".card-title, .card-box": {
+              "text-align": "left",
+              "color": "#edefeb"
+            }
+          },
+          "_name": "article07",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"article07\" group=\"Article\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{\n    'mbr-fullscreen': fullScreen,\n    'mbr-parallax-background': bg.parallax}\">\n  <mbr-parameters>\n    <header>Size</header>\n    <input type=\"checkbox\" title=\"Full Screen\" name=\"fullScreen\">\n    <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\" checked>\n    <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" step=\"1\" value=\"0\">\n    <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" step=\"1\" value=\"0\">\n    <input type=\"range\" inline title=\"Content Width\" name=\"contentWidth\" min=\"8\" max=\"12\" step=\"1\" value=\"12\">\n    <header>Show/Hide</header>\n    <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n    <input type=\"checkbox\" title=\"Subtitle\" name=\"showSubtitle\" checked>\n    <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n    <input type=\"checkbox\" title=\"Buttons\" name=\"showButtons\">\n    <input type=\"color\" title=\"Wrap Bg\" name=\"wrapBgColor\" value=\"#181818\">\n    <header>Background</header>\n    <fieldset type=\"background\" name=\"bg\" parallax>\n      <input type=\"image\" title=\"Image\" value=\"@PROJECT_PATH@/assets/images/background1.jpg\" parallax>\n      <input type=\"color\" title=\"Color\" value=\"#181818\" selected>\n      <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n    </fieldset>\n    <header condition=\"bg.type === 'video'\">Fallback Image</header>\n    <input type=\"image\" title=\"Fallback Image\" value=\"@PROJECT_PATH@/assets/images/background1.jpg\" name=\"fallBackImage\" condition=\"bg.type === 'video'\">\n    <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\" checked>\n    <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#ffffff\" condition=\"overlay && bg.type !== 'color'\">\n    <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.3\" condition=\"overlay && bg.type !== 'color'\">\n  </mbr-parameters>\n\n  <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type == 'video'\"></div>\n  <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type!== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\"></div>\n  <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n    <div class=\"row justify-content-center\">\n      <div class=\"card col-md-12 col-lg-{{contentWidth}}\">\n        <div class=\"card-wrapper\">\n          <h3 class=\"card-title mbr-fonts-style mbr-white mt-3 mb-4\" mbr-theme-style=\"display-2\" mbr-if=\"showTitle\" data-app-selector=\".card-title, .card-box\"><b>ProjectX: Pioneering Innovation in the Digital Landscape</b></h3>\n          <div class=\"row card-box align-left\">\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\">\n                  <b>Introduction</b>\n                </h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">\n                  In an increasingly interconnected world, innovation drives growth and opportunity across industries. ProjectX has emerged as a transformative initiative aimed at addressing some of the most pressing challenges in technology, business, and society. This article provides a comprehensive overview of ProjectX, its objectives, key features, benefits, challenges, and its potential impact across various sectors.\n                </p>\n              </div>\n            </div>\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>What is ProjectX?</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\"><b>Overview</b><br>ProjectX is a multifaceted initiative designed to foster innovation, collaboration, and technological advancement. Conceived as a response to evolving market needs, ProjectX aims to create solutions that leverage cutting-edge technologies such as artificial intelligence (AI), blockchain, and the Internet of Things (IoT). The project encompasses a wide array of applications spanning various domains, including finance, healthcare, education, and sustainability.<br><br><b>Core Mission</b><br>The core mission of ProjectX is to empower individuals, businesses, and communities by:<br>1.Driving Technological Innovation: Developing and implementing advanced technologies that address real-world challenges.<br>2.Facilitating Collaboration: Creating a collaborative ecosystem where stakeholders can interact, share resources, and co-create solutions.<br>3.Promoting Socio-Economic Development: Ensuring that the benefits of innovation are accessible to all, particularly marginalized communities.<br>4.Encouraging Sustainability: Fostering a culture of sustainability within technological advancement to address climate change and resource depletion.</p>\n              </div>\n            </div>\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>Key Features of ProjectX</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\"><b>1. Innovative Technology Solutions</b><br>ProjectX is at the forefront of technological innovation, utilizing emerging technologies to develop solutions tailored to specific industry needs. Key technologies integrated within ProjectX include:<br>*Artificial Intelligence (AI): AI is leveraged for data analysis, predictive modeling, and enhancing user experiences across applications.<br>*Blockchain: The use of blockchain technology ensures transparency, security, and traceability in transactions and data sharing.<br>*Internet of Things (IoT): IoT devices are implemented for real-time data collection and enhanced operational efficiency.<br><br>2. Collaborative Ecosystem<br>One of the distinguishing features of ProjectX is its commitment to collaboration. The project fosters partnerships between:<br>*Businesses: Collaborating with startups, SMEs, and large corporations to drive innovation and product development.<br>*Research Institutions: Partnering with universities and research centers to validate new technologies and methodologies.<br>*Governments: Working with policymakers to ensure that innovations align with regulatory frameworks and social needs.<br><br>3. User-Centric Design<br>ProjectX prioritizes the needs and experiences of its users. The solutions are designed with a user-centric approach, ensuring usability, accessibility, and satisfaction. This approach involves:<br>*User Research: Conducting surveys and focus groups to gather feedback on user needs and preferences.<br>*Prototyping: Developing prototypes that can be tested and refined based on user input.<br>*Continuous Improvement: Regularly updating solutions based on user feedback and technological advancements.<br><br>4. Sustainability Focus<br>Sustainability is a core principle of ProjectX. The initiative integrates environmentally friendly practices in its technology development processes, which include:<br>*Energy-Efficient Solutions: Prioritizing the development of energy-efficient applications and hardware.<br>*Circular Economy Models: Promoting reuse, recycling, and responsible disposal of tech products.<br>*Sustainable Partnerships: Collaborating with organizations that share a commitment to sustainability.<br><br>5. Educational Initiatives<br>A significant aspect of ProjectX is its focus on education and skill development. It aims to equip individuals and communities with the skills necessary to thrive in a digital economy through:<br>*Training Programs: Offering workshops and online courses in technology, entrepreneurship, and digital literacy.<br>*Mentorship Opportunities: Connecting users with industry experts for guidance and support.<br>*Community Engagement: Organizing events and hackathons to foster innovation and collaboration within communities.</p>\n              </div>\n            </div>\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>Benefits of ProjectX</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">1. Empowerment Through Technology<br>ProjectX aims to empower users by providing access to innovative technological solutions that enhance productivity, efficiency, and economic opportunities. Individuals and businesses that leverage these technologies can gain a competitive edge in their respective fields.<br><br>2. Economic Growth and Job Creation<br>By fostering innovation and supporting entrepreneurial ventures, ProjectX contributes to economic growth and job creation. The initiative encourages startups and SMEs to develop new products and services, driving job opportunities in various sectors.<br><br>3. Increased Collaboration<br>The emphasis on collaboration within ProjectX cultivates a vibrant ecosystem where ideas and resources flow freely. This collaborative environment accelerates innovation, leading to the faster development and deployment of solutions.<br><br>4. Enhanced Accessibility<br>ProjectX's user-centric design ensures that technologies are accessible to a broader audience. By addressing the needs of marginalized communities and focusing on education, ProjectX aims to bridge the digital divide and promote inclusivity.<br><br>5. Positive Environmental Impact<br>With its commitment to sustainability, ProjectX seeks to minimize the environmental impact of technology through responsible practices and innovative solutions. By promoting sustainable models, it paves the way for a greener future.</p>\n              </div>\n            </div><div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>Challenges and Considerations</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">1. Market Competition<br>The technology landscape is highly competitive, with numerous initiatives vying for attention and resources. ProjectX must continually differentiate itself and maintain a robust value proposition to attract users and partners.<br><br>2. Regulatory Hurdles<br>Navigating complex regulatory environments can pose challenges for ProjectX, particularly concerning data privacy, blockchain implementation, and AI ethics. Compliance with regulations is necessary for long-term success and credibility.<br><br>3. Technological Limitations<br>While ProjectX leverages cutting-edge technologies, limitations exist in terms of scalability, interoperability, and integration. Overcoming these challenges will be crucial for the successful implementation of solutions.<br><br>4. User Adoption<br>Despite its focus on user-centric design, encouraging widespread adoption of new technologies can be challenging. Effective marketing and education strategies will be essential to familiarize users with ProjectX's offerings and benefits.<br><br>5. Sustainability Trade-offs<br>Balancing innovation with sustainability considerations can be challenging. ProjectX must carefully evaluate its practices to ensure that short-term gains do not compromise long-term environmental goals.</p>\n              </div>\n            </div><div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>Real-World Applications of ProjectX</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">1. Healthcare Innovations<br>In the healthcare sector, ProjectX is leveraging AI and IoT technologies to improve patient care and streamline healthcare delivery. Potential applications include:<br><br>Remote Patient Monitoring: IoT devices can be used to collect real-time health data, allowing healthcare providers to monitor patients from afar and make timely interventions.<br>Data Analytics: AI tools can analyze large datasets to identify trends and support clinical decision-making, ultimately improving patient outcomes.<br>2. Financial Solutions<br>ProjectX aims to revolutionize the financial sector by introducing blockchain-based solutions for transparency, security, and efficiency. Key applications might include:<br><br>Smart Contracts: Automating financial transactions and agreements to enhance trust and reduce costs.<br>Decentralized Finance (DeFi): Enabling peer-to-peer lending and borrowing while eliminating intermediaries.<br>3. Smart Cities<br>In the context of urban development, ProjectX envisions the creation of smart cities powered by IoT and AI. Potential initiatives could involve:<br><br>Intelligent Traffic Management: Using real-time data analytics to optimize traffic flow, reduce congestion, and improve public transportation systems.<br>Energy Management: Implementing smart grids that balance energy supply and demand, promoting sustainable energy use.<br>4. Education and Skill Development<br>Through its educational initiatives, ProjectX seeks to enhance digital literacy and tech skills, particularly among underrepresented groups. This could involve:<br><br>Online Learning Platforms: Developing interactive and accessible online courses covering various technology domains.<br>Mentorship Programs: Connecting learners with industry professionals for hands-on experience and guidance.<br>5. Sustainability Projects<br>ProjectX emphasizes sustainability across all its initiatives. Examples might include:<br><br>Renewable Energy Solutions: Developing technologies that optimize the use of renewable energy sources, such as solar and wind.<br>Waste Management Innovations: Implementing IoT-enabled solutions to monitor and optimize waste collection and recycling processes.</p>\n              </div>\n            </div><div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>The Future of ProjectX</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">As ProjectX continues to evolve, several trends and developments may shape its direction:<br><br>1. Expansion into Emerging Markets<br>With a commitment to inclusivity, ProjectX may focus on expanding its reach into emerging markets, providing innovative solutions tailored to the unique challenges faced by these regions. Collaborating with local stakeholders will be essential for success.<br><br>2. Innovative Partnerships<br>As ProjectX grows, establishing strategic partnerships with established technology companies, academic institutions, and government bodies will enhance its capabilities and broaden its impact. These collaborations can lead to innovative solutions that address complex challenges.<br><br>3. Integration of Advanced Technologies<br>The integration of advanced technologies, such as quantum computing and augmented reality (AR), may enhance ProjectX's offerings. By staying at the forefront of technological advancements, ProjectX can maintain its competitive edge.<br><br>4. Focus on Ethical Considerations<br>As AI and other technologies continue to shape industries, ProjectX will likely prioritize ethical considerations in its developments. This includes ensuring transparency, accountability, and fairness in AI algorithms and data use.<br><br>5. Sustainability Leadership<br>ProjectX is poised to position itself as a leader in sustainable technology innovation. By continuing to prioritize eco-friendly practices and promoting circular economy models, it can contribute to mitigating climate change and fostering a sustainable future.</p>\n              </div>\n            </div><div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\">\n                  <b>Conclusion</b>\n                </h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">ProjectX represents a bold initiative at the intersection of technology, innovation, and social impact. By empowering individuals and companies through cutting-edge solutions, fostering collaboration, and emphasizing sustainability, ProjectX is paving the way for a brighter future.<br><br>While challenges exist, the initiative’s commitment to user-centric design, accessibility, and responsible innovation positions it as a critical player in shaping the future of technology. As ProjectX continues its journey, it stands to make a lasting impact on industries and communities worldwide, ensuring that the benefits of innovation are shared and accessible to all. Through its transformative potential, ProjectX exemplifies the spirit of progress and the relentless pursuit of a better, more inclusive future in the digital landscape.</p>\n              </div>\n            </div>\n          </div>\n          <div mbr-buttons mbr-theme-style=\"display-7\" class=\"mbr-section-btn\" mbr-if=\"showButtons\" data-toolbar=\"-mbrBtnMove\">\n            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">Start Now</a>\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>",
+          "_anchor": "article07-1",
+          "_isUserblock": true,
+          "_cid": "v8yezO1bnl",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        }
+      ]
+    }
+  }
+}
